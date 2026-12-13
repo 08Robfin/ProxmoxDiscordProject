@@ -1,4 +1,5 @@
 ﻿# 🚀 Proxmox Discord Manager
+> This project has been discontinued and is no longer actively developed or maintained.
 
 A Python bot to manage your Proxmox VMs and Containers directly from Discord. No VPN required to check status or boot machines.
 
